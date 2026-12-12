@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أراك — برنامج إدارة الصيدلية</title>
+<meta name="description" content="أراك: برنامج صيدلية بالعربي لإدارة الأصناف والبيع والصلاحية والمشتريات والتقارير والنواقص، من شاشة واحدة.">
+<style>
+:root{
+  --ink:#12211c; --ink2:#3d544c; --muted:#6b8078;
+  --brand:#0f6b4f; --brand2:#0b8a63; --mint:#e8f4ef; --line:#dbe7e1;
+  --bg:#fbfdfc; --card:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;line-height:1.75;-webkit-text-size-adjust:100%}
+a{color:var(--brand);text-decoration:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+header.top{position:sticky;top:0;background:rgba(251,253,252,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px);z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.2px}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff;font-size:17px;font-weight:800}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:14px;background:var(--brand);color:#fff;font-weight:700;font-size:16px;border:0;box-shadow:0 6px 18px rgba(15,107,79,.18)}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line);box-shadow:none}
+.hero{padding:46px 0 10px;text-align:center}
+.hero h1{font-size:clamp(26px,6vw,42px);line-height:1.35;margin:0 0 12px}
+.hero p{color:var(--ink2);font-size:clamp(15px,3.6vw,18px);margin:0 auto 24px;max-width:620px}
+.hero .cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pill{display:inline-block;background:var(--mint);color:var(--brand);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700;margin-bottom:16px}
+section{padding:34px 0}
+h2{font-size:clamp(20px,4.6vw,27px);margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px;font-size:15px}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 16px}
+.card h3{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.card h3 .dot{width:9px;height:9px;border-radius:3px;background:var(--brand2);flex:none}
+.card p{margin:0;color:var(--ink2);font-size:15px}
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.step .n{width:32px;height:32px;border-radius:10px;background:var(--mint);color:var(--brand);font-weight:800;display:grid;place-items:center;flex:none}
+.step b{display:block;margin-bottom:2px}
+.step span{color:var(--ink2);font-size:15px}
+.honest{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.honest ul{margin:8px 0 0;padding-inline-start:20px;color:var(--ink2)}
+.honest li{margin:6px 0}
+.note{color:var(--muted);font-size:13.5px;margin-top:10px}
+.final{background:linear-gradient(135deg,var(--brand),var(--brand2));border-radius:20px;color:#fff;text-align:center;padding:30px 18px}
+.final h2{color:#fff}
+.final p{color:#dff3ea;margin:6px 0 20px}
+.final .btn{background:#fff;color:var(--brand)}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 40px;color:var(--muted);font-size:13.5px;text-align:center}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="logo"><span class="mark">أ</span> أراك</div>
+    <a class="btn ghost" href="#trial">تجربة</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <span class="pill">شغّال يوميًا في صيدليتين في المنصورة</span>
+    <h1>برنامج صيدليتك، بالعربي، من المتصفح</h1>
+    <p>أصنافك، البيع، الصلاحية، المشتريات، التقارير، والنواقص اللي بتتجمّع لوحدها وتتحوّل لأمر شراء — كله في مكان واحد، من موبايل أو كمبيوتر.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/201080080519?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A3%D8%B1%D8%A7%D9%83" rel="noopener">اطلب تجربة ٣٠ يوم</a>
+      <a class="btn ghost" href="#screens">شوف الشاشات</a>
+    </div>
+  </div>
+
+  <section id="screens">
+    <h2>الشاشات</h2>
+    <p class="sub">كل شاشة بتشتغل لوحدها من أول يوم، ومش محتاجة تركيب على كل جهاز.</p>
+    <div class="grid">
+      <div class="card"><h3><span class="dot"></span>الأصناف</h3><p>قاعدة أصناف فيها أكتر من ٣١ ألف صنف مصري، بحث سريع بالاسم أو الباركود، وتعديل فوري.</p></div>
+      <div class="card"><h3><span class="dot"></span>البيع</h3><p>بيع بالعلبة أو الشريط، والصنف بيتخصم من أقرب دفعة للانتهاء تلقائيًا، فالصالح مبيضيعش.</p></div>
+      <div class="card"><h3><span class="dot"></span>الصلاحية</h3><p>كل دفعة بتاريخ انتهائها، والصنف بيظهر بالأحمر قبل ٣٠ يوم من الانتهاء، وتقدر تفلتر بالفرع.</p></div>
+      <div class="card"><h3><span class="dot"></span>المشتريات</h3><p>فاتورة التوريد بتضيف المخزون والدفعة وتاريخ الانتهاء مرة واحدة، من غير ما تدخل الصنف مرتين.</p></div>
+      <div class="card"><h3><span class="dot"></span>التقارير</h3><p>مبيعات وربح تقديري لكل فرع، وتقدر تعرف مبيعاتك من غير ما تفتح دفتر.</p></div>
+      <div class="card"><h3><span class="dot"></span>النواقص</h3><p>أي صنف بيخلص بيتسجل في النواقص، وتقدر تجمّع النواقص لمخزن واحد وتطلع أمر شراء مرتب.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>لمين؟</h2>
+    <p class="sub">لصيدلية فرع واحد أو أكثر، ولأي حد مسؤول عن التوريد والتشغيل.</p>
+    <div class="grid">
+      <div class="card"><h3><span class="dot"></span>صيدلية واحدة</h3><p>تبدأ بالأصناف والبيع والصلاحية، وتشوف النواقص بتتجمّع لوحدها بدل ما تتكتب في ورقة.</p></div>
+      <div class="card"><h3><span class="dot"></span>أكثر من فرع</h3><p>كل فرع بشاشته، وتقدر تنقل بينهم من فوق، والتقارير بتتجمع لكل الفروع.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>إزاي تبدأ</h2>
+    <div class="steps">
+      <div class="step"><div class="n">١</div><div><b>كلّمنا</b><span>تبعتلنا اسم الصيدلية وعدد الفروع، ونتفق على معاد نبدأ فيه.</span></div></div>
+      <div class="step"><div class="n">٢</div><div><b>نجهّز أصنافك</b><span>نحمّل أصنافك وأسعارك، ونظبط الفروع والمستخدمين معاك.</span></div></div>
+      <div class="step"><div class="n">٣</div><div><b>تجربة ٣٠ يوم</b><span>تستخدمه في شغلك الحقيقي، وتحكم بنفسك قبل أي التزام.</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>بصراحة</h2>
+    <div class="honest">
+      <p>أراك مش برنامج شركة كبيرة، هو برنامج بنيناه وشغّلناه في صيدلياتنا الأول. عشان كده بنقولك الناقص قبل ما تسأل:</p>
+      <ul>
+        <li>شغّال كل يوم في صيدليتين، وفيهم أكتر من ٣١ ألف صنف محمّل.</li>
+        <li>لسه بنعمل: شاشة العملاء، والمرتجعات، والجرد، والعمل بدون إنترنت.</li>
+        <li>يعني لو شغلك بيعتمد على المرتجعات أو الجرد اليومي، استنى شوية أو كلّمنا ونقولك إمتى.</li>
+      </ul>
+      <p class="note">مفيش أسعار على الصفحة عن قصد. بنتكلم في السعر بعد التجربة، لما تشوف البرنامج شغال في صيدليتك.</p>
+    </div>
+  </section>
+
+  <section id="trial">
+    <div class="final">
+      <h2>جرّبه على صيدليتك</h2>
+      <p>٣٠ يوم، من غير التزام، وإحنا اللي بنجهّز الأصناف معاك.</p>
+      <a class="btn" href="https://wa.me/201080080519?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AC%D8%B1%D8%A8%20%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20%D8%A3%D8%B1%D8%A7%D9%83" rel="noopener">اطلب التجربة على واتساب</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">أراك — المنصورة، مصر</div>
+</footer>
+</body>
+</html>
